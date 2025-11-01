@@ -1,0 +1,30 @@
+name: food_delivery_app
+description: Ứng dụng bán đồ ăn Flutter
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.0.5
+  intl: ^0.18.1 
+  flutter_local_notifications: ^17.0.0  # THÊM MỚI: Push notification
+  timezone: ^0.9.2  # THÊM MỚI: Timezone cho notification
+  shared_preferences: ^2.2.2  # THÊM MỚI: Lưu role user
+  animations: ^2.0.11  # THÊM MỚI: Animation package
+  fl_chart: ^0.66.0  # THÊM MỚI: Biểu đồ cho admin
+  qr_flutter: ^4.1.0 # THÊM MỚI: Tạo QR code
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
